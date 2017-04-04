@@ -23,6 +23,12 @@
 - [👀 see the alias require preset code](https://github.com/fliphub/fliphub/blob/master/packages/fliphub/src/presets/PresetAliasRequire.js)
 
 
+[fusebox]: http://fuse-box.org/
+[fusebox-alias]: http://fuse-box.org/#alias
+[fusebox-homedir]: http://fuse-box.org/#home-directory
+[fuse-arithmetic]: http://fuse-box.org/#arithmetic-instructions
+
+
 [rollup-alias]: https://github.com/rollup/rollup-plugin-alias
 [babel-setup]: https://babeljs.io/docs/setup/
 [babel-module-resolver]: https://github.com/tleunen/babel-plugin-module-resolver

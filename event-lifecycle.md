@@ -19,7 +19,7 @@ contexts.configs.done
 contexts.create.done
 ```
 
-any class extending [hub][https://github.com/fliphub/fliphub/blob/master/modules/fliphub-core/Hub.js] will have the following methods subscribed to the events, if they exist.
+any class extending [hub](https://github.com/fliphub/fliphub/blob/master/modules/fliphub-core/Hub.js) will have the following methods subscribed to the events, if they exist.
 
 ```js
 preConfigs

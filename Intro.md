@@ -8,12 +8,12 @@
 [fliphub-npm-image]: https://img.shields.io/npm/v/fliphub.svg
 [fliphub-npm-url]: https://npmjs.org/package/fliphub
 
+<!--[![Slack][slack-image]][slack-url]-->
 
 # 🏗💠 fliphub
 [![Build Status][travis-image]](travis-url)
 [![NPM version][fliphub-npm-image]][fliphub-npm-url]
 [![fliphub][gitter-badge]][gitter-url]
-<!--[![Slack][slack-image]][slack-url]-->
 [![flipfam][flipfam-image]][flipfam-url]
 [![Dependencies][david-deps-img]][david-deps-url]
 [![MIT License][license-image]][license-url]

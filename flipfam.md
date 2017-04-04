@@ -134,6 +134,7 @@ keep up to date! updated daily.
 ## ⛓ flipchain
 
 [![NPM version][flipchain-npm-image]][flipchain-npm-url]
+
 [flipchain-npm-image]: https://img.shields.io/npm/v/flipchain.svg
 [flipchain-npm-url]: https://npmjs.org/package/flipchain
 
@@ -242,14 +243,16 @@ uses
 
 ## 🔎 🎯 flipfind
 
+[![NPM version][flipfind-npm-image]][flipfind-npm-url]
+
+[flipfind-npm-image]: https://img.shields.io/npm/v/flipfind.svg
+[flipfind-npm-url]: https://npmjs.org/package/flipfind
+
+
 > find and resolve files automatically
 > searches nearby paths in an optimized order
 
 [flipfind][flipfind]
-
-[![NPM version][flipfind-npm-image]][flipfind-npm-url]
-[flipfind-npm-image]: https://img.shields.io/npm/v/flipfind.svg
-[flipfind-npm-url]: https://npmjs.org/package/flipfind
 
 
 ## 🏹 fliphub-alias

@@ -20,7 +20,7 @@
 - [🗞️ rollup aliases][rollup-alias]
 - [💣 fusebox aliases][fusebox-alias]
 - [👀 see the alias resolve preset code](https://github.com/fliphub/fliphub/blob/master/packages/fliphub/src/presets/PresetAliasResolve.js)
-- [👀 see the alias require preset code(https://github.com/fliphub/fliphub/blob/master/packages/fliphub/src/presets/PresetAliasRequire.js)
+- [👀 see the alias require preset code](https://github.com/fliphub/fliphub/blob/master/packages/fliphub/src/presets/PresetAliasRequire.js)
 
 
 [rollup-alias]: https://github.com/rollup/rollup-plugin-alias

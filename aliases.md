@@ -19,5 +19,19 @@
 - [🕸 webpack aliases][webpack-alias]
 - [🗞️ rollup aliases][rollup-alias]
 - [💣 fusebox aliases][fusebox-alias]
-- [👀 see the alias resolve preset code][https://github.com/fliphub/fliphub/blob/master/packages/fliphub/src/presets/PresetAliasResolve.js]
-- [👀 see the alias require preset code][https://github.com/fliphub/fliphub/blob/master/packages/fliphub/src/presets/PresetAliasRequire.js]
+- [👀 see the alias resolve preset code](https://github.com/fliphub/fliphub/blob/master/packages/fliphub/src/presets/PresetAliasResolve.js)
+- [👀 see the alias require preset code(https://github.com/fliphub/fliphub/blob/master/packages/fliphub/src/presets/PresetAliasRequire.js)
+
+
+[rollup-alias]: https://github.com/rollup/rollup-plugin-alias
+[babel-setup]: https://babeljs.io/docs/setup/
+[babel-module-resolver]: https://github.com/tleunen/babel-plugin-module-resolver
+[babel-loader-builder]: https://github.com/aretecode/babel-loader-builder
+[babel-monorepo]: [https://github.com/babel/babel/blob/master/doc/design/monorepo.md]
+[babel-make]: [https://github.com/babel/babel/blob/master/Makefile]
+
+[webpack]: https://webpack.js.org/
+[webpack-alias]: https://webpack.js.org/configuration/resolve/
+[webpack-root]: https://webpack.js.org/guides/migrating/#resolve-root-resolve-fallback-resolve-modulesdirectories
+[medium-webpack-difficulty]: https://medium.com/@dtothefp/why-can-t-anyone-write-a-simple-webpack-tutorial-d0b075db35ed#.b57i57t24
+[webpack-externals]: https://webpack.js.org/configuration/externals/#components/sidebar/sidebar.jsx

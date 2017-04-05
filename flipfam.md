@@ -18,6 +18,7 @@ keep up to date! updated daily.
 ## ⛓🔈 fliplog
 
 [![NPM version][fliplog-npm-image]][fliplog-npm-url]
+
 [fliplog-npm-image]: https://img.shields.io/npm/v/fliplog.svg
 [fliplog-npm-url]: https://npmjs.org/package/fliplog
 

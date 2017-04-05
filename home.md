@@ -8,7 +8,7 @@
 [fliphub-npm-image]: https://img.shields.io/npm/v/fliphub.svg
 [fliphub-npm-url]: https://npmjs.org/package/fliphub
 
-<!--[![Slack][slack-image]][slack-url]-->
+<!-- [![Slack][slack-image]][slack-url] -->
 
 # 🏗💠 fliphub
 [![Build Status][travis-image]](travis-url)
@@ -56,7 +56,6 @@ npm i fliphub --save
 - [fliphub-core](#fliphub-core)
   - [presets](#-presets)
   - [hubs](#-hubs)
-  - [tests][tests]
 - [examples](#-examples)
 - [apps](#-apps)
 - [cli](#-cli)
@@ -69,7 +68,9 @@ npm i fliphub --save
 
 ## 📅❗ **__[changelog][changelog]__**
 keep up to date! updated frequently.
-[changelog]: https://github.com/fliphub/fliphub/blob/refactor2/docs/CHANGELOG.md
+
+[changelog]: https://github.com/fliphub/fliphub/blob/master/docs/CHANGELOG.md
+
 <!-- also see the [board](https://github.com/fliphub/fliphub/issues#boards?repos=82865013) -->
 
 #### all the apps
@@ -128,21 +129,19 @@ const apps = [
 
 FlipHub.init({
   presets: {
-    front: {
+    reusable: {
       entry: './src/index.js',
-      html: '#root',
-      fusebox: true,
+      flips: {to: 'fusebox'},
     },
   },
   apps,
 }).build()
 ```
 
-[they are configured for each environment by default](#-default settings)
+[they are configured for each environment by default][docs-presets-default]
 [and can be customized for any config you want](#-flags)
-[it can build itself with webpack, fusebox, or rollup, with the flip of an env flag][src-pkg-json]
 
-## the problem
+## ⚠️ the problem
 - [build systems are notorious for their difficulty][medium-webpack-difficulty].
 - finding and setting up the right
   - scripts
@@ -162,8 +161,8 @@ FlipHub.init({
 - time intensive; switching build systems for 1 app is grueling
 - ... all of the above for _every application_
 
-## the solution
-- [with the flip of a flag](#flags), you can go from [webpack][webpack], to [fusebox][fusebox], or any other supported build system.
+## ✔️ the solution
+- [with the flip of a flag](#flags), you can go from [webpack][], to [fusebox][], to [rollup][] or any other supported [build systems](#build-systems).
 - [existing webpack configs](#compat) can be used and enhanced with ease.
 - [create plugins](#create-your-own-plugins) to start converting your build system to another, flip the switch to keep compatibility without breaking everything,
 
@@ -188,22 +187,6 @@ FlipHub.init({
 - [examples-code-splitting][examples-code-splitting] 🚧
 - [examples-es6-ts-config][examples-es6-ts-config] 🚧
 - [examples-flags][examples-flags] 🚧
-
-[examples-minimal]: https://github.com/fliphub/fliphub/tree/master/examples/minimal
-[examples-compat]: https://github.com/fliphub/fliphub/tree/master/examples/compat
-[examples-react]: https://github.com/fliphub/fliphub/tree/master/examples/react
-[examples-react-and-alias]: https://github.com/fliphub/fliphub/tree/master/examples/react-and-alias
-[examples-canadas]: https://github.com/fliphub/fliphub/tree/master/examples/canadas
-[examples-lint]: https://github.com/fliphub/fliphub/tree/master/examples/lint
-[examples-empty]: https://github.com/fliphub/fliphub/tree/master/examples/empty
-[examples-monorepo]: https://github.com/fliphub/fliphub/tree/master/examples/monorepo
-[examples-typescript]: https://github.com/fliphub/fliphub/tree/master/examples/typescript
-[examples-webworker]: https://github.com/fliphub/fliphub/tree/master/examples/webworker
-[examples-tests]: https://github.com/fliphub/fliphub/tree/master/examples/tests
-[examples-code-splitting]: https://github.com/fliphub/fliphub/tree/master/examples/code-splitting
-[examples-es6-ts-config]: https://github.com/fliphub/fliphub/tree/master/examples/es6-ts-config
-[examples-node]: https://github.com/fliphub/fliphub/tree/master/examples/node
-[examples-flags]: https://github.com/fliphub/fliphub/tree/master/examples/flags
 
 
 
@@ -239,107 +222,58 @@ const appsWithArgs = [{
 }]
 ```
 
-
-
-## 🐛 debugging
-- ⚙ with full options for debugging everything in the flipping process, debugging is a breeze.
-- inside of every [workflow][src-core-workflow], there is `.log`, [fliplog][fliplog-url]
-[see the docs for debugging][docs-debugging]
-
-
-[src-core-workflow]: https://github.com/fliphub/fliphub/tree/refactor2/packages/fliphub-core/src
-[src-fliphubp-hubs]: https://github.com/fliphub/fliphub/tree/refactor2/packages/fliphub/src/hubs
-[src-fliphubp-configdefaulter]: https://github.com/fliphub/fliphub/blob/refactor2/packages/fliphub/src/hubs/ConfigDefaulter.js
-[src-fliphubp-presets]: https://github.com/fliphub/fliphub/tree/refactor2/packages/fliphub/src/presets
-[src-fliphub-core]: https://github.com/fliphub/fliphub/tree/refactor2/packages/fliphub/src/core
-
-
-[docs-cli]: https://github.com/fliphub/fliphub/tree/refactor2/docs/cli.md
-[docs-cli]: https://github.com/fliphub/fliphub/tree/refactor2/docs/cli.md
-[docs-alias]: https://github.com/fliphub/fliphub/tree/refactor2/docs/cli.md
-[docs-presets]: https://github.com/fliphub/fliphub/tree/refactor2/docs/cli.md
-[docs-dependencies]: https://github.com/fliphub/fliphub/tree/refactor2/docs/dependencies.md
-[docs-debugging]: https://github.com/fliphub/fliphub/tree/refactor2/docs/debugging.md
-[docs-event-lifecycle]: https://github.com/fliphub/fliphub/tree/refactor2/docs/event-lifecycle.md
-[docs-hubs]: https://github.com/fliphub/fliphub/tree/refactor2/docs/hubs.md
-[docs-next]: https://github.com/fliphub/fliphub/tree/refactor2/docs/next.md
-[docs-operations]: https://github.com/fliphub/fliphub/tree/refactor2/docs/operations.md
-[docs-preset-sourcemaps]: https://github.com/fliphub/fliphub/tree/refactor2/docs/preset-sourcemaps.md
-[docs-preset-html]: https://github.com/fliphub/fliphub/tree/refactor2/docs/preset-html.md
-[docs-preset-default]: https://github.com/fliphub/fliphub/tree/refactor2/docs/preset-default.md
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# properties (link to interfaces)
-all optional
-any options from any bundler (usually will not work without at least `entry`, and `output`)
-
-### parent config
-  - inheritable by each app
-  - when using a single app, the parent config is the app config
-  - same properties as app, but
-    - no name
-    - no bundler properties
-    - has the apps property
-
-### app
-  - presets: `Object` | `Array<string>`
-  - flips `Array<Bundlers>` | `Bundler`
-  - inherit: `boolean`, whether to inherit the parent config
-  - root: `string`, path to resolve paths to
-  - defaults: `boolean`, disables all defaults
-
-
-
-
-
-
-
+<!--
 # 🕳 digging deeper
-
-## 🖇 helpers
+## 🖇 tools
 - see flipfam
-
-
-
-# 🏗 build systems
-- [webpack][webpack-url]
-- [fusebox][fusebox-url]
-- [rollup][rollup-url]
-- [another bundler? request it][new-issue-url]
-
-
-
+-->
 
 
 # v0
 v0 is still available as [flipbox][flipbox-url] but is unmaintained.
 
+
 [flipbox-url]: https://www.npmjs.com/package/flipbox
+[webpack-url]: https://webpack.js.org/
+[rollup-url]: rollupjs.org
+[fusebox-url]: fuse-box.org
+[docs-presets-default]: https://github.com/fliphub/fliphub/wiki/presets-default
+[examples-minimal]: https://github.com/fliphub/fliphub/tree/master/examples/minimal
+[examples-compat]: https://github.com/fliphub/fliphub/tree/master/examples/compat
+[examples-react]: https://github.com/fliphub/fliphub/tree/master/examples/react
+[examples-react-and-alias]: https://github.com/fliphub/fliphub/tree/master/examples/react-and-alias
+[examples-canadas]: https://github.com/fliphub/fliphub/tree/master/examples/canadas
+[examples-lint]: https://github.com/fliphub/fliphub/tree/master/examples/lint
+[examples-empty]: https://github.com/fliphub/fliphub/tree/master/examples/empty
+[examples-monorepo]: https://github.com/fliphub/fliphub/tree/master/examples/monorepo
+[examples-typescript]: https://github.com/fliphub/fliphub/tree/master/examples/typescript
+[examples-webworker]: https://github.com/fliphub/fliphub/tree/master/examples/webworker
+[examples-tests]: https://github.com/fliphub/fliphub/tree/master/examples/tests
+[examples-code-splitting]: https://github.com/fliphub/fliphub/tree/master/examples/code-splitting
+[examples-es6-ts-config]: https://github.com/fliphub/fliphub/tree/master/examples/es6-ts-config
+[examples-node]: https://github.com/fliphub/fliphub/tree/master/examples/node
+[examples-flags]: https://github.com/fliphub/fliphub/tree/master/examples/flags
+
+[src-core-workflow]: https://github.com/fliphub/fliphub/tree/master/packages/fliphub-core/src
+[src-fliphubp-hubs]: https://github.com/fliphub/fliphub/tree/master/packages/fliphub/src/hubs
+[src-fliphubp-configdefaulter]: https://github.com/fliphub/fliphub/blob/master/packages/fliphub/src/hubs/ConfigDefaulter.js
+[src-fliphubp-presets]: https://github.com/fliphub/fliphub/tree/master/packages/fliphub/src/presets
+[src-fliphub-core]: https://github.com/fliphub/fliphub/tree/master/packages/fliphub/src/core
 
 
-
-
-
-
-
-
+[docs-cli]: https://github.com/fliphub/fliphub/tree/master/docs/cli.md
+[docs-cli]: https://github.com/fliphub/fliphub/tree/master/docs/cli.md
+[docs-alias]: https://github.com/fliphub/fliphub/tree/master/docs/cli.md
+[docs-presets]: https://github.com/fliphub/fliphub/tree/master/docs/cli.md
+[docs-dependencies]: https://github.com/fliphub/fliphub/tree/master/docs/dependencies.md
+[docs-debugging]: https://github.com/fliphub/fliphub/tree/master/docs/debugging.md
+[docs-event-lifecycle]: https://github.com/fliphub/fliphub/tree/master/docs/event-lifecycle.md
+[docs-hubs]: https://github.com/fliphub/fliphub/tree/master/docs/hubs.md
+[docs-next]: https://github.com/fliphub/fliphub/tree/master/docs/next.md
+[docs-operations]: https://github.com/fliphub/fliphub/tree/master/docs/operations.md
+[docs-preset-sourcemaps]: https://github.com/fliphub/fliphub/tree/master/docs/preset-sourcemaps.md
+[docs-preset-html]: https://github.com/fliphub/fliphub/tree/master/docs/preset-html.md
+[docs-preset-default]: https://github.com/fliphub/fliphub/tree/master/docs/preset-default.md
 
 
 
@@ -358,25 +292,6 @@ v0 is still available as [flipbox][flipbox-url] but is unmaintained.
 [flow-middleware]: https://github.com/fliphub/fliphub/tree/master/flow/MiddlewareInterface
 [flow-app]: https://github.com/fliphub/fliphub/tree/master/flow/MiddlewareInterface
 
-[todo-flags]: https://github.com/fliphub/fliphub/tree/master/docs/todos/middleware/flags.md
-[todo-aliasing]: https://github.com/fliphub/fliphub/tree/master/docs/todos/middleware/aliasing.md
-[todo-compat]: https://github.com/fliphub/fliphub/tree/master/docs/todos/middleware/compat.md
-[todo-HMR]: https://github.com/fliphub/fliphub/tree/master/docs/todos/middleware/HMR.md
-[todo-loaders]: https://github.com/fliphub/fliphub/tree/master/docs/todos/middleware/loaders.md
-[todo-middleware]: https://github.com/fliphub/fliphub/tree/master/docs/todos/middleware/middleware.md
-[todo-polyfill]: https://github.com/fliphub/fliphub/tree/master/docs/todos/middleware/polyfill.md
-[todo-presets]: https://github.com/fliphub/fliphub/tree/master/docs/todos/middleware/presets.md
-[todo-tasks]: https://github.com/fliphub/fliphub/tree/master/docs/todos/middleware/tasks.md
-[todo-architecture]: https://github.com/fliphub/fliphub/tree/master/docs/todos/architecture.md
-[todo-build-systems]: https://github.com/fliphub/fliphub/tree/master/docs/todos/build-systems.md
-[todo-commander]: https://github.com/fliphub/fliphub/tree/master/docs/todos/commander.md
-[todo-core]: https://github.com/fliphub/fliphub/tree/master/docs/todos/core.md
-[todo-docs]: https://github.com/fliphub/fliphub/tree/master/docs/todos/docs.md
-[todo-examples]: https://github.com/fliphub/fliphub/tree/master/docs/todos/examples.md
-[todo-helpers]: https://github.com/fliphub/fliphub/tree/master/docs/todos/helpers.md
-[todo-later-soon-next]: https://github.com/fliphub/fliphub/tree/master/docs/todos/later-soon-next.md
-[todo-perf]: https://github.com/fliphub/fliphub/tree/master/docs/todos/perf.md
-[todo-tests]: https://github.com/fliphub/fliphub/tree/master/docs/todos/tests.md
 
 
 [david-deps-img]: https://david-dm.org/fliphub/fliphub.svg

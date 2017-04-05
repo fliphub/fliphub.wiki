@@ -27,10 +27,12 @@ class CustomPreset {
     if (args) this.args = args
   }
 
+  coreInit(workflow) {}
+
   decorate(context, bundler, workflow) {}
   postDecorate(context, bundler, workflow) {}
 
-  init() {}
+  init(workflow) {}
 
   fromWebpack(bundlerConfig, workflow) {}
   fromRollup(bundlerConfig, workflow) {}
@@ -61,13 +63,13 @@ const flips = new FlipHub({
 ### as chain
 
 ```js
-const flips = new FlipHub({
+const flips = FlipHub.init({
   apps: [{
     name: 'canada',
     entry: './src/index.js',
     output: './public/canada',
   }],
-})
+}).create()
 
 flips.addPresets({
   eh: new CustomPreset('your initial non-built-in args if needed'),

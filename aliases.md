@@ -1,3 +1,4 @@
+## 🏹 aliasing
 
 ### problems
   - relatively importing files is a major pain `../../../../../utils`
@@ -19,25 +20,20 @@
 - [🕸 webpack aliases][webpack-alias]
 - [🗞️ rollup aliases][rollup-alias]
 - [💣 fusebox aliases][fusebox-alias]
-- [👀 see the alias resolve preset code](https://github.com/fliphub/fliphub/blob/master/packages/fliphub/src/presets/PresetAliasResolve.js)
-- [👀 see the alias require preset code](https://github.com/fliphub/fliphub/blob/master/packages/fliphub/src/presets/PresetAliasRequire.js)
+- [👀 see the alias resolve preset code][src-alias-resolve]
+- [👀 see the alias require preset code][src-alias-require]
 
 
-[fusebox]: http://fuse-box.org/
-[fusebox-alias]: http://fuse-box.org/#alias
-[fusebox-homedir]: http://fuse-box.org/#home-directory
-[fuse-arithmetic]: http://fuse-box.org/#arithmetic-instructions
-
-
+[src-alias-resolve]: https://github.com/fliphub/fliphub/blob/master/packages/fliphub/src/presets/PresetAliasResolve.js]
+[src-alias-require]: https://github.com/fliphub/fliphub/blob/master/packages/fliphub/src/presets/PresetAliasRequire.js
+[react-refs-error]: https://facebook.github.io/react/docs/error-decoder.html?invariant=119
+[shrinkwrap]: https://docs.npmjs.com/cli/shrinkwrap
 [rollup-alias]: https://github.com/rollup/rollup-plugin-alias
-[babel-setup]: https://babeljs.io/docs/setup/
-[babel-module-resolver]: https://github.com/tleunen/babel-plugin-module-resolver
-[babel-loader-builder]: https://github.com/aretecode/babel-loader-builder
-[babel-monorepo]: [https://github.com/babel/babel/blob/master/doc/design/monorepo.md]
-[babel-make]: [https://github.com/babel/babel/blob/master/Makefile]
-
-[webpack]: https://webpack.js.org/
+[fliphub-alias]: https://www.npmjs.com/package/fliphub-alias
+[fliphub-resolve]: https://www.npmjs.com/package/fliphub-resolve
+[mono-root]: https://www.npmjs.com/package/mono-root
+[docs-alias]: https://github.com/fliphub/fliphub/tree/master/docs/cli.md
 [webpack-alias]: https://webpack.js.org/configuration/resolve/
 [webpack-root]: https://webpack.js.org/guides/migrating/#resolve-root-resolve-fallback-resolve-modulesdirectories
-[medium-webpack-difficulty]: https://medium.com/@dtothefp/why-can-t-anyone-write-a-simple-webpack-tutorial-d0b075db35ed#.b57i57t24
-[webpack-externals]: https://webpack.js.org/configuration/externals/#components/sidebar/sidebar.jsx
+[fusebox-alias]: http://fuse-box.org/#alias
+[babel-module-resolver]: https://github.com/tleunen/babel-plugin-module-resolver

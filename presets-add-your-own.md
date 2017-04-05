@@ -27,18 +27,18 @@ class CustomPreset {
     if (args) this.args = args
   }
 
-  decorate(context, bundler, this.workflow) {}
-  postDecorate(context, bundler, this.workflow) {}
+  decorate(context, bundler, workflow) {}
+  postDecorate(context, bundler, workflow) {}
 
   init() {}
 
-  fromWebpack(bundlerConfig, this.workflow) {}
-  fromRollup(bundlerConfig, this.workflow) {}
-  fromFuseBox(bundlerConfig, this.workflow) {}
+  fromWebpack(bundlerConfig, workflow) {}
+  fromRollup(bundlerConfig, workflow) {}
+  fromFuseBox(bundlerConfig, workflow) {}
 
-  toWebpack(bundlerConfig, this.workflow) {}
-  toRollup(bundlerConfig, this.workflow) {}
-  toFuseBox(bundlerConfig, this.workflow) {}
+  toWebpack(bundlerConfig, workflow) {}
+  toRollup(bundlerConfig, workflow) {}
+  toFuseBox(bundlerConfig, workflow) {}
 }
 ```
 

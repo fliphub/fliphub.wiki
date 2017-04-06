@@ -31,7 +31,7 @@ const FlipHubCore = require('fliphub-core')
 
 ### ❔ when
 
-there are multiple things [context](#context), one [core](#core), one [workflow](#workflow) to connect them, and reusable configurations that optionally can be inherited
+there are multiple things [context](#-context), one [core](#-core), one [workflow](#-workflow) to connect them, and reusable configurations that optionally can be inherited
 
 ### ❔ why
 
@@ -65,9 +65,8 @@ this allows extremely easy maintenance and extension because
 
 
 
-## ✳️⛓ context
+## ✳️ context
 - extends [flipchain/ChainedMapExtendable](https://www.npmjs.com/package/flipchain)
-
 
 ## ⚙ configs
 - options/config/opts/prefs/settings/args

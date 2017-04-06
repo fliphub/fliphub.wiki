@@ -39,7 +39,7 @@ const FlipHub = require('fliphub')
 new FlipHub({entry: './src/index.js'}).build()
 ```
 
-## 📦 usage
+### 📦 installation
 ```bash
 yarn add fliphub
 npm i fliphub --save
@@ -49,7 +49,7 @@ npm i fliphub --save
 [cli][docs-cli]
 -->
 
-# 🗝️ legend
+### 🗝️ legend
 - [introduction](#-intro)
 - [all the apps](#-all-the-apps)
 - [flipfam][flipfam-url]
@@ -79,17 +79,18 @@ one app? two apps? 100 apps? fusebox, rollup, _and_ webpack? nodejs server, infe
 
 ```js
 const FlipHub = require('fliphub')
+
+// take an existing config, flip it to fusebox or rollup or webpack
+const config = require('./webpack.config.js')
+config.flips = {to: 'fusebox'}
+
 const apps = [
-  {
-    name: 'reacted',
-    config: './webpack.config.js'
-    flips: {to: 'fusebox'},
-  },
+  config,
+
   {
     name: 'infernod',
     entry: './src/index.js',
-    presets: ['inferno', 'neutrino-preset-happypack'],
-    html: './src/index.html',
+    presets: ['inferno', 'neutrino-preset-happypack', 'web'],
   },
   {
     name: 'backend',
@@ -162,9 +163,9 @@ FlipHub.init({
 - ... all of the above for _every application_
 
 ## ✔️ the solution
-- [with the flip of a flag](#flags), you can go from [webpack][], to [fusebox][], to [rollup][] or any other supported [build systems](#build-systems).
-- [existing webpack configs](#compat) can be used and enhanced with ease.
-- [create plugins](#create-your-own-plugins) to start converting your build system to another, flip the switch to keep compatibility without breaking everything,
+- [with the flip of a flag](#-flags), you can go from [webpack][webpack-url], to [fusebox][fusebox-url], to [rollup][rollup-url] or any other supported [build system][docs-build-systems].
+- [existing configs](#-examples) can be used and enhanced with ease.
+- [easily create presets & hubs][docs-presets-add-your-own] to start converting your build system to another, flip the switch to keep compatibility without breaking everything,
 
 
 
@@ -189,18 +190,22 @@ FlipHub.init({
 - [examples-flags][examples-flags] 🚧
 
 
+# 📚 documentation
+
+- [📖 see the wiki][wiki-url]
+- [🚧 see the work-in-progress docs][docs-wip]
+
 
 # 💠 hubs (middleware +)
 [docs hubs][docs-hubs]
 
-## 🚩 flags
-## ☕🏳️ filters
-white [flags](#flags) are used to filter which apps are run for different [operations](#app-operations)
 
-apps, and app operations can be filtered based on flags either per app, or for all apps.
-[see the examples](#examples)
+## 🚩 flags
+#### ☕🏳️ filters
+white-list flags are used to filter which apps are run for different [operations][wiki-url]
 
 ## 🏹 aliasing
+
 [see the alias docs][docs-alias]
 
 
@@ -233,6 +238,10 @@ const appsWithArgs = [{
 v0 is still available as [flipbox][flipbox-url] but is unmaintained.
 
 
+[docs-build-systems]: https://github.com/fliphub/fliphub/wiki/supported-build-systems
+[docs-presets-add-your-own]: https://github.com/fliphub/fliphub/wiki/presets-add-your-own
+[wip-docs]: https://github.com/fliphub/fliphub/tree/master/docs
+[wiki-url]: https://github.com/fliphub/fliphub/wiki
 [flipbox-url]: https://www.npmjs.com/package/flipbox
 [webpack-url]: https://webpack.js.org/
 [rollup-url]: rollupjs.org
